@@ -1,4 +1,5 @@
 ---
+slug: bbs불교방송연등회1
 title: BBS불교방송 연등회
 post_date: 2026-12-03T15:08:00+09:00
 overview_category:
@@ -11,8 +12,11 @@ installation_solution: P4mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/02_측면전경.webp
-  - /assets/img/portfolio/01_정면전경.webp
+  - /assets/img/portfolio/k8t60ytrcb.webp
+  - /assets/img/portfolio/dbet24tvvh.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-03T15:09:27+09:00'
 ---
 
 종로 도심에서 열린 BBS불교방송 연등회 현장에 옥외형 LED 전광판을 렌탈로 공급하고, 행사 시간 동안 운영을 지원했습니다.
