@@ -1,4 +1,5 @@
 ---
+slug: 제14회mbn건강미박람회
 title: 제 14회 MBN 건강미 박람회
 post_date: 2026-12-03T13:48:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/07_송출점검2.webp
-  - /assets/img/portfolio/05_무대세팅.webp
-  - /assets/img/portfolio/06_송출점검1.webp
-  - /assets/img/portfolio/03_무대측면.webp
-  - /assets/img/portfolio/04_LED근접.webp
-  - /assets/img/portfolio/02_LED정면.webp
-  - /assets/img/portfolio/01_행사장전경.webp
+  - /assets/img/portfolio/7js03mey6g.webp
+  - /assets/img/portfolio/1w7ac02h7j.webp
+  - /assets/img/portfolio/72heokywek.webp
+  - /assets/img/portfolio/ng5b6uuqoh.webp
+  - /assets/img/portfolio/fh5wdnkpt1.webp
+  - /assets/img/portfolio/td5yy36e2a.webp
+  - /assets/img/portfolio/okenedpgej.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-03T13:48:35+09:00'
 ---
 
 ## 현장 소개
