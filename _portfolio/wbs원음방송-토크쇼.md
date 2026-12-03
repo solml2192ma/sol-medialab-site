@@ -1,4 +1,5 @@
 ---
+slug: wbs원음방송토크쇼
 title: WBS원음방송 토크쇼
 post_date: 2026-12-03T14:08:00+09:00
 overview_category:
@@ -11,8 +12,11 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_스튜디오전경.webp
-  - /assets/img/portfolio/02_LED화면근접.webp
+  - /assets/img/portfolio/un3yu7tz9q.webp
+  - /assets/img/portfolio/v00ovtpqo0.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-03T14:09:15+09:00'
 ---
 
 ## 방송 스튜디오 토크쇼에 렌탈로 구성한 LED 전광판
