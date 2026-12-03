@@ -1,4 +1,5 @@
 ---
+slug: 동대문롯데캐슬skyl65
 title: 동대문 롯데캐슬SKY-L65
 post_date: 2026-12-03T13:55:00+09:00
 overview_category: []
@@ -10,13 +11,16 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/03_콘텐츠송출.webp
-  - /assets/img/portfolio/02_화면점등.webp
-  - /assets/img/portfolio/07_촬영진행.webp
-  - /assets/img/portfolio/08_라이브클래식.webp
-  - /assets/img/portfolio/05_화면확인.webp
-  - /assets/img/portfolio/06_현장전경.webp
-  - /assets/img/portfolio/04_리허설.webp
+  - /assets/img/portfolio/a3l2iw7t9c.webp
+  - /assets/img/portfolio/jdrtt8b00l.webp
+  - /assets/img/portfolio/hng81ko6hn.webp
+  - /assets/img/portfolio/ivjb4bjxll.webp
+  - /assets/img/portfolio/pe9j85cv31.webp
+  - /assets/img/portfolio/yhcfzc7xph.webp
+  - /assets/img/portfolio/d6699x76ht.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-03T13:56:30+09:00'
 ---
 
 ## 현장 소개
