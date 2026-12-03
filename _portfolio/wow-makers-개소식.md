@@ -1,4 +1,5 @@
 ---
+slug: wowmakers개소식
 title: WOW Makers 개소식
 post_date: 2026-12-03T15:06:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P4mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/07_개소식타이틀화면.webp
-  - /assets/img/portfolio/05_영상송출_도심.webp
-  - /assets/img/portfolio/06_화면점검.webp
-  - /assets/img/portfolio/03_영상송출_풍경.webp
-  - /assets/img/portfolio/04_영상송출_수면.webp
-  - /assets/img/portfolio/01_무대전경.webp
-  - /assets/img/portfolio/02_객석과무대.webp
+  - /assets/img/portfolio/fxi9h7g6sr.webp
+  - /assets/img/portfolio/wsq7imhqpl.webp
+  - /assets/img/portfolio/qxy61b60qd.webp
+  - /assets/img/portfolio/uumk8bsyae.webp
+  - /assets/img/portfolio/r4kwem4mp5.webp
+  - /assets/img/portfolio/uoq5ohinj6.webp
+  - /assets/img/portfolio/equ5idw1rw.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-03T15:07:54+09:00'
 ---
 
 수원대학교 미래혁신관 로비에서 열린 'WOW Makers 개소식'에 실내용 대형 LED 전광판을 렌탈해 행사 기간 동안 운영한 현장입니다. 탁 트인 로비 중앙에 화면을 세우고, 개소식 타이틀 화면과 영상 콘텐츠를 송출했습니다.
