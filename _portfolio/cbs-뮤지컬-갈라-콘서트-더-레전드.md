@@ -1,4 +1,5 @@
 ---
+slug: cbs뮤지컬갈라콘서트더레전드
 title: CBS 뮤지컬 갈라 콘서트 '더 레전드'
 post_date: 2026-12-07T16:35:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_타이틀화면포토타임.webp
-  - /assets/img/portfolio/04_야간차지연화면.webp
-  - /assets/img/portfolio/07_측면에서본LED.webp
-  - /assets/img/portfolio/08_로비전체전경.webp
-  - /assets/img/portfolio/05_야간마이클리화면.webp
-  - /assets/img/portfolio/01_낮로비LED전경.webp
-  - /assets/img/portfolio/02_출연진소개화면.webp
-  - /assets/img/portfolio/03_관람객과포토월.webp
+  - /assets/img/portfolio/h81ikqvr4x.webp
+  - /assets/img/portfolio/9gtbdd5hmq.webp
+  - /assets/img/portfolio/xtvzqqc41r.webp
+  - /assets/img/portfolio/5b3l0epjw6.webp
+  - /assets/img/portfolio/0g2tt8z8p3.webp
+  - /assets/img/portfolio/v3fcfhko6b.webp
+  - /assets/img/portfolio/50dqg72k6b.webp
+  - /assets/img/portfolio/yj35decsvo.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-07T16:36:40+09:00'
 ---
 
 잠실 롯데콘서트홀 로비에서 **CBS 뮤지컬 갈라 콘서트 '더 레전드'**의 포토월을 솔미디어랩의 **p2 LED 전광판 렌탈**로 구성했습니다. 인쇄물 대신 영상이 바뀌는 화면을 두어, 관람객이 공연 전후에 사진을 남길 수 있는 공간이 되었습니다.
