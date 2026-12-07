@@ -1,4 +1,5 @@
 ---
+slug: 뉴스킨wearetheone1
 title: 뉴스킨 WE ARE THE ONE 1
 post_date: 2026-12-07T15:34:00+09:00
 overview_category: []
@@ -10,14 +11,17 @@ installation_solution: 시스템 운영
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_무대화면정면.webp
-  - /assets/img/portfolio/07_강연화면.webp
-  - /assets/img/portfolio/08_객석에서본무대.webp
-  - /assets/img/portfolio/04_발표자료송출.webp
-  - /assets/img/portfolio/05_공연영상화면.webp
-  - /assets/img/portfolio/06_공연패턴영상.webp
-  - /assets/img/portfolio/02_입장중객석.webp
-  - /assets/img/portfolio/03_내빈소개화면.webp
+  - /assets/img/portfolio/k85rp7cg0g.webp
+  - /assets/img/portfolio/dak6z6fadd.webp
+  - /assets/img/portfolio/90z68aip11.webp
+  - /assets/img/portfolio/t2fez2h1a6.webp
+  - /assets/img/portfolio/gwh45c8dol.webp
+  - /assets/img/portfolio/mbkt557404.webp
+  - /assets/img/portfolio/bg8bjiatst.webp
+  - /assets/img/portfolio/fpmhcu8bof.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-07T15:35:51+09:00'
 ---
 
 세종대학교 광개토관 그랜드볼룸에서 열린 **뉴스킨 'WE ARE THE ONE 1'** 제품 소개 행사에서 솔미디어랩이 **LED 전광판 운영**을 담당했습니다. 오프닝, 내빈 소개, 발표, 공연이 이어지는 동안 무대 화면을 순서에 맞춰 송출했습니다.
