@@ -1,4 +1,5 @@
 ---
+slug: bbs불교방송순국선열애국열사한국추모문화축제
 title: BBS불교방송 순국선열 애국열사 한국추모문화축제
 post_date: 2026-12-07T15:14:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P4mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_행사타이틀화면.webp
-  - /assets/img/portfolio/07_북공연화면.webp
-  - /assets/img/portfolio/08_공연화면과객석.webp
-  - /assets/img/portfolio/04_객석에서본행사장.webp
-  - /assets/img/portfolio/05_식전행사전경.webp
-  - /assets/img/portfolio/06_행사중확대화면.webp
-  - /assets/img/portfolio/02_행사전화면세팅.webp
-  - /assets/img/portfolio/03_행사당일오전전경.webp
+  - /assets/img/portfolio/gd1czitqee.webp
+  - /assets/img/portfolio/k4boajk4id.webp
+  - /assets/img/portfolio/eypdiw0370.webp
+  - /assets/img/portfolio/3lqazvtd1i.webp
+  - /assets/img/portfolio/u6i3hbgwdk.webp
+  - /assets/img/portfolio/w9g9gbmh2o.webp
+  - /assets/img/portfolio/ps6qvz3lb1.webp
+  - /assets/img/portfolio/1x4cppbce2.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-07T15:15:14+09:00'
 ---
 
 서대문독립공원 순국선열추념탑 앞에서 열린 **BBS불교방송 제2회 순국선열·애국열사·강제징용 희생자를 위한 한국추모문화축제**에 솔미디어랩이 **야외 LED 전광판 렌탈**로 함께했습니다. 추념탑과 부조 벽을 가리지 않는 무대 측면에 대형 화면을 세팅했습니다.
