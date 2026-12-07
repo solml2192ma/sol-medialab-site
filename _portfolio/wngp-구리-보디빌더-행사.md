@@ -1,4 +1,5 @@
 ---
+slug: wngp구리보디빌더행사
 title: WNGP 구리 보디빌더 행사
 post_date: 2026-12-07T15:18:00+09:00
 overview_category:
@@ -11,9 +12,12 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_무대전경과후원사화면.webp
-  - /assets/img/portfolio/02_측면LED후원사송출.webp
-  - /assets/img/portfolio/03_객석에서본무대.webp
+  - /assets/img/portfolio/5sudqoqivs.webp
+  - /assets/img/portfolio/1w74mrfgrl.webp
+  - /assets/img/portfolio/yz1h8zrotq.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-07T15:20:42+09:00'
 ---
 
 의정부 신한대학교 벧엘관에서 열린 **WNGP 구리 보디빌더 행사**에 솔미디어랩이 **LED 전광판 렌탈 운영**으로 참여했습니다. 무대 측면에 LED 화면을 세팅하고 후원사 영상을 순서대로 송출했습니다.
