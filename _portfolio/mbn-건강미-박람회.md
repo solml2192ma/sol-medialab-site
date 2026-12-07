@@ -1,4 +1,5 @@
 ---
+slug: mbn건강미박람회
 title: MBN 건강미 박람회
 post_date: 2026-12-07T16:39:00+09:00
 overview_category:
@@ -11,12 +12,15 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_박람회입구전경.webp
-  - /assets/img/portfolio/02_무대LED점등.webp
-  - /assets/img/portfolio/04_무대전경.webp
-  - /assets/img/portfolio/05_중계카메라위치.webp
-  - /assets/img/portfolio/06_측면에서본무대.webp
-  - /assets/img/portfolio/03_LED화면정면.webp
+  - /assets/img/portfolio/t77toqei8h.webp
+  - /assets/img/portfolio/el4hgih9th.webp
+  - /assets/img/portfolio/9sfe7ft29r.webp
+  - /assets/img/portfolio/pvctspi9dk.webp
+  - /assets/img/portfolio/0ltx19ujsv.webp
+  - /assets/img/portfolio/in1embbadg.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-07T16:40:14+09:00'
 ---
 
 코엑스 D홀에서 열린 **13회 MBN 건강미 박람회** 특설 무대에 솔미디어랩이 **LED 전광판 렌탈**과 **중계 운영**을 맡았습니다. 무대 중앙 LED 화면과 함께 프롬프터용 TV, 카메라와 스위처를 구성해 유튜브 중계와 녹화까지 진행했습니다.
