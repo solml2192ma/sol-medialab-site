@@ -18,16 +18,17 @@ export function detailFor(lay, displayWidth) {
 
 /**
  * @param {object} lay buildLayout() 결과
- * @param {{showLan?: boolean, showPower?: boolean, title?: string, detail?: boolean}} opt
+ * @param {{showLan?: boolean, showPower?: boolean, title?: string, detail?: boolean, resolution?: {w: number, h: number}}} opt
  *   detail=true 이면 칸 안에 포트 번호·연결 순서를 적는다. 해상도는 LAN에만 표시한다.
  */
 export function renderSvg(lay, opt = {}) {
-  const { showLan = true, showPower = true, title = '', detail = false } = opt;
+  const { showLan = true, showPower = true, title = '', detail = false, resolution } = opt;
+  const showResolution = showLan && resolution;
   const W = lay.totalW;
   const H = lay.totalH;
   const u = Math.max(W, H) / 220; // 기준 길이 단위 (선 굵기/글자 크기)
   const marginL = u * MARGIN_L;
-  const marginT = u * 14; // 제목과 열 번호
+  const marginT = u * (showResolution && title ? 19 : 14); // 제목과 열 번호
   const marginR = u * MARGIN_R;
   const legendRows = (showLan ? Math.ceil(lay.lanLines.length / 4) : 0) + (showPower ? Math.ceil(lay.powerChains.length / 4) : 0) + 2;
   const legendH = u * (5 + legendRows * 5);
@@ -39,7 +40,11 @@ export function renderSvg(lay, opt = {}) {
     `<svg xmlns="http://www.w3.org/2000/svg" data-ox="${f(marginL)}" data-oy="${f(marginT)}" viewBox="0 0 ${f(vbW)} ${f(vbH)}" width="${f(vbW)}" height="${f(vbH)}" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">`,
   );
   out.push(`<rect width="${f(vbW)}" height="${f(vbH)}" fill="#fff"/>`);
-  if (title) out.push(text(marginL, u * 4, title, u * 3.4, '#111', 'start', 'bold'));
+  if (showResolution) {
+    const label = `해상도 ${resolution.w.toLocaleString('ko-KR')} × ${resolution.h.toLocaleString('ko-KR')} px`;
+    out.push(text(vbW - marginR, u * 4, label, u * 3.4, '#111', 'end', 'bold'));
+  }
+  if (title) out.push(text(marginL, u * (showResolution ? 9 : 4), title, u * 3.4, '#111', 'start', 'bold'));
   out.push(`<g transform="translate(${f(marginL)} ${f(marginT)})">`);
 
   // 상단 열 번호 / 좌측 행 번호: 각 실제 캐비닛의 중심에 맞춘다.
@@ -172,8 +177,8 @@ function text(x, y, s, size, fill, anchor = 'start', weight = 'normal') {
  * sized=false 이면 width/height 없이 viewBox만 둔다 (인쇄 화면에서 CSS로 크기를 맞출 때).
  */
 export function renderCombined(lay, opt = {}) {
-  const { title = '', sized = true, detail = false, logoDataUrl = '', alerts = [] } = opt;
-  const a = renderSvg(lay, { showLan: true, showPower: false, detail, title: logoDataUrl ? title : `${title}${title ? ' — ' : ''}LAN 배선` });
+  const { title = '', sized = true, detail = false, logoDataUrl = '', alerts = [], resolution } = opt;
+  const a = renderSvg(lay, { showLan: true, showPower: false, detail, resolution, title: logoDataUrl ? title : `${title}${title ? ' — ' : ''}LAN 배선` });
   const b = renderSvg(lay, { showLan: false, showPower: true, detail, title: logoDataUrl ? title : `${title}${title ? ' — ' : ''}POWER 배선` });
   const dim = (s) => {
     const m = s.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);

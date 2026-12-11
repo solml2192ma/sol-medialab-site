@@ -1,5 +1,5 @@
 // 브라우저 내보내기: PNG / 엑셀 / 인쇄(PDF)
-import { renderCombined, detailFor } from './render.js?warnings=1';
+import { renderCombined, detailFor } from './render.js?lan-resolution=1';
 import { makeXlsx } from './xlsx.js?outputs=1';
 import { buildReport } from './report.js?base=1';
 import { outputWarnings } from './output-warnings.js?outputs=1';
@@ -30,7 +30,13 @@ export async function exportPng(ctx) {
   logoCanvas.getContext('2d').drawImage(logo, 0, 0);
   const logoDataUrl = logoCanvas.toDataURL('image/png');
   // 칸이 충분히 크면(가로 3200px 기준) 칸 안에 LAN 번호·순서·해상도도 함께 적는다
-  const svg = renderCombined(ctx.lay, { title: ctx.title, detail: detailFor(ctx.lay, 3200), logoDataUrl, alerts: outputWarnings(ctx.res, ctx.lay, ctx.input) });
+  const svg = renderCombined(ctx.lay, {
+    title: ctx.title,
+    detail: detailFor(ctx.lay, 3200),
+    logoDataUrl,
+    alerts: outputWarnings(ctx.res, ctx.lay, ctx.input),
+    resolution: ctx.res.pixel.resolution,
+  });
   const vb = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
   const ratio = Number(vb[2]) / Number(vb[1]);
   const width = 3200; // 인쇄해도 선명한 크기
