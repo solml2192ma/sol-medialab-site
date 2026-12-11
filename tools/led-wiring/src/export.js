@@ -1,5 +1,5 @@
 // 브라우저 내보내기: PNG / 엑셀 / 인쇄(PDF)
-import { renderCombined, detailFor } from './render.js?lan-resolution=3';
+import { renderCombined, detailFor } from './render.js?lan-resolution=4';
 import { makeXlsx } from './xlsx.js?outputs=1';
 import { buildReport } from './report.js?base=1';
 import { outputWarnings } from './output-warnings.js?outputs=1';

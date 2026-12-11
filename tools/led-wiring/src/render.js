@@ -26,7 +26,8 @@ export function renderSvg(lay, opt = {}) {
   const resolutionLabel = showLan && resolution
     ? `Resolution ${resolution.w.toLocaleString('ko-KR')} × ${resolution.h.toLocaleString('ko-KR')} px`
     : '';
-  const heading = [title, resolutionLabel].filter(Boolean).join(' · ');
+  const lanTitle = resolutionLabel ? title.replace(/ · (?=\d+×\d+(?:$| — ))/, ' ') : title;
+  const heading = [lanTitle, resolutionLabel].filter(Boolean).join(' · ');
   const spacedHeading = resolutionLabel ? heading.replaceAll(' · ', '\u2003·\u2003') : heading;
   const W = lay.totalW;
   const H = lay.totalH;
