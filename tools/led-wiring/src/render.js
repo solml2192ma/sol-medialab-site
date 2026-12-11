@@ -27,6 +27,7 @@ export function renderSvg(lay, opt = {}) {
     ? `Resolution ${resolution.w.toLocaleString('ko-KR')} × ${resolution.h.toLocaleString('ko-KR')} px`
     : '';
   const heading = [title, resolutionLabel].filter(Boolean).join(' · ');
+  const spacedHeading = resolutionLabel ? heading.replaceAll(' · ', '\u2003·\u2003') : heading;
   const W = lay.totalW;
   const H = lay.totalH;
   const u = Math.max(W, H) / 220; // 기준 길이 단위 (선 굵기/글자 크기)
@@ -45,7 +46,7 @@ export function renderSvg(lay, opt = {}) {
   out.push(`<rect width="${f(vbW)}" height="${f(vbH)}" fill="#fff"/>`);
   if (heading) {
     const headingSize = resolutionLabel ? Math.min(u * 3.4, (W + marginR / 2) / heading.length) : u * 3.4;
-    out.push(text(marginL, u * 4, heading, headingSize, '#111', 'start', 'bold'));
+    out.push(text(marginL, u * 4, spacedHeading, headingSize, '#111', 'start', 'bold'));
   }
   out.push(`<g transform="translate(${f(marginL)} ${f(marginT)})">`);
 
