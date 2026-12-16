@@ -1,8 +1,5 @@
 ---
 title: 동대문 롯데캐슬SKY-L65
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-03T13:56:30+09:00
 slug: 동대문롯데캐슬skyl65
 post_date: 2026-12-03T13:55:00+09:00
 overview_category:
@@ -22,6 +19,9 @@ gallery:
   - /assets/img/portfolio/pe9j85cv31.webp
   - /assets/img/portfolio/yhcfzc7xph.webp
   - /assets/img/portfolio/d6699x76ht.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T18:01:46+09:00'
 ---
 
 ## 현장 소개
