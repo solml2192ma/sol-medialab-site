@@ -1,4 +1,5 @@
 ---
+slug: cbs하나님을기쁘시게스튜디오촬영
 title: CBS "하나님을 기쁘시게" 스튜디오 촬영
 post_date: 2026-12-16T17:51:00+09:00
 overview_category:
@@ -11,11 +12,14 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/03_측면_타이틀화면.webp
-  - /assets/img/portfolio/04_스튜디오전경.webp
-  - /assets/img/portfolio/05_정면_웜톤조명.webp
-  - /assets/img/portfolio/01_정면_타이틀화면.webp
-  - /assets/img/portfolio/02_정면_십자가화면.webp
+  - /assets/img/portfolio/74kk634cwl.webp
+  - /assets/img/portfolio/w9efr81rj3.webp
+  - /assets/img/portfolio/c7c21akwgj.webp
+  - /assets/img/portfolio/ca98ga0t9l.webp
+  - /assets/img/portfolio/zq1kz7jd1q.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T17:54:08+09:00'
 ---
 
 **방송 카메라 앞에 서는 LED 배경, 렌탈로 구성했습니다**
