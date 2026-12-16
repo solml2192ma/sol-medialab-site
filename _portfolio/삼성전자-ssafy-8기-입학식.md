@@ -1,4 +1,5 @@
 ---
+slug: 삼성전자ssafy8기입학식
 title: 삼성전자 SSAFY 8기 입학식
 post_date: 2026-12-16T14:00:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/02_오프닝화면.webp
-  - /assets/img/portfolio/08_단체기념촬영.webp
-  - /assets/img/portfolio/05_SSAFY모자이크화면.webp
-  - /assets/img/portfolio/06_입학식진행.webp
-  - /assets/img/portfolio/07_무대토크순서.webp
-  - /assets/img/portfolio/01_점등전무대.webp
-  - /assets/img/portfolio/03_입학생프로필화면.webp
-  - /assets/img/portfolio/04_교육소개자료송출.webp
+  - /assets/img/portfolio/p6gij7kced.webp
+  - /assets/img/portfolio/fd0u0vtvlu.webp
+  - /assets/img/portfolio/4hyg4oiv38.webp
+  - /assets/img/portfolio/r3i8ed37ke.webp
+  - /assets/img/portfolio/jtd00f1xc9.webp
+  - /assets/img/portfolio/rngo37r3y7.webp
+  - /assets/img/portfolio/gp956kzf1g.webp
+  - /assets/img/portfolio/hnxtz441sw.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T14:01:26+09:00'
 ---
 
 역삼 멀티캠퍼스에서 열린 **삼성 청년 SW 아카데미 8기 입학식**에 솔미디어랩이 **LED 전광판 렌탈**을 지원했습니다. 강당 무대 전면을 채우는 대형 LED 화면으로 입학생의 얼굴, 교육 소개 자료, 기념 이미지를 이어서 보여주었습니다.
