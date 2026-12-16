@@ -1,4 +1,5 @@
 ---
+slug: cbs스튜디오하나님을기쁘시게
 title: CBS 스튜디오 "하나님을 기쁘시게"
 post_date: 2026-12-16T14:43:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/04_무대배경연출.webp
-  - /assets/img/portfolio/05_조명톤영상.webp
-  - /assets/img/portfolio/06_공연장배경.webp
-  - /assets/img/portfolio/07_드럼영상화면.webp
-  - /assets/img/portfolio/01_연주영상송출.webp
-  - /assets/img/portfolio/02_점등전화면세팅.webp
-  - /assets/img/portfolio/03_연주클로즈업.webp
+  - /assets/img/portfolio/9t7bece7uj.webp
+  - /assets/img/portfolio/kaxjddqtuk.webp
+  - /assets/img/portfolio/yxxfskb0g6.webp
+  - /assets/img/portfolio/bl73016f3e.webp
+  - /assets/img/portfolio/uqmqtm3gj4.webp
+  - /assets/img/portfolio/yrwt62a8az.webp
+  - /assets/img/portfolio/5sqvauy7k8.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T14:44:59+09:00'
 ---
 
 목동 CBS 공개 스튜디오의 '하나님을 기쁘시게' 방송촬영 무대에 솔미디어랩이 **p2 LED 전광판을 렌탈**로 구성했습니다. 중앙의 와이드 화면과 양옆의 세로형 날개 화면이 하나의 곡선형 무대 배경을 이룹니다.
