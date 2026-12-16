@@ -1,4 +1,5 @@
 ---
+slug: kaist삼성전자산학협력센터강연회
 title: KAIST-삼성전자 산학협력센터 강연회
 post_date: 2026-12-16T15:51:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_연사영상송출.webp
-  - /assets/img/portfolio/07_객석에서본화면.webp
-  - /assets/img/portfolio/08_마무리현장.webp
-  - /assets/img/portfolio/03_화면근접.webp
-  - /assets/img/portfolio/04_행사타이틀송출.webp
-  - /assets/img/portfolio/05_발표자료송출.webp
-  - /assets/img/portfolio/01_강연현장전경.webp
-  - /assets/img/portfolio/02_점등테스트.webp
+  - /assets/img/portfolio/7pj6xwgu2d.webp
+  - /assets/img/portfolio/rpk06y4fof.webp
+  - /assets/img/portfolio/kx9cosluhr.webp
+  - /assets/img/portfolio/u6szmsroyi.webp
+  - /assets/img/portfolio/d6qcknep3a.webp
+  - /assets/img/portfolio/udw3movk31.webp
+  - /assets/img/portfolio/kakd4nrd6a.webp
+  - /assets/img/portfolio/us0f9db4d1.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T15:52:23+09:00'
 ---
 
 ## 현장 개요
