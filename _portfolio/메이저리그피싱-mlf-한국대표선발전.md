@@ -1,4 +1,5 @@
 ---
+slug: 메이저리그피싱mlf한국대표선발전
 title: 메이저리그피싱(MLF) 한국대표선발전
 post_date: 2026-12-16T17:08:00+09:00
 overview_category: []
@@ -10,14 +11,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_점등전경.webp
-  - /assets/img/portfolio/07_송출화면확인.webp
-  - /assets/img/portfolio/08_촬영환경.webp
-  - /assets/img/portfolio/03_측면전경.webp
-  - /assets/img/portfolio/04_배경과화면.webp
-  - /assets/img/portfolio/05_점등화면.webp
-  - /assets/img/portfolio/01_행사장전경.webp
-  - /assets/img/portfolio/02_LED화면정면.webp
+  - /assets/img/portfolio/k7dpkahswb.webp
+  - /assets/img/portfolio/pzfhbep8kt.webp
+  - /assets/img/portfolio/eho7w4nlmw.webp
+  - /assets/img/portfolio/60q9vr0uzl.webp
+  - /assets/img/portfolio/znsdqr6ghq.webp
+  - /assets/img/portfolio/6og69q6qir.webp
+  - /assets/img/portfolio/f6cpy601dy.webp
+  - /assets/img/portfolio/jaotwiuz0c.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T17:10:02+09:00'
 ---
 
 ## 현장 소개
