@@ -1,4 +1,5 @@
 ---
+slug: 삼성전자ssafy6기수료식
 title: 삼성전자 SSAFY 6기 수료식
 post_date: 2026-12-16T15:15:00+09:00
 overview_category:
@@ -11,12 +12,15 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_객석에서본화면.webp
-  - /assets/img/portfolio/07_수료증수여.webp
-  - /assets/img/portfolio/05_온라인단체화면.webp
-  - /assets/img/portfolio/01_수료식모자이크월.webp
-  - /assets/img/portfolio/02_무대화면세팅완료.webp
-  - /assets/img/portfolio/03_참가자화면송출.webp
+  - /assets/img/portfolio/p7pa011xa3.webp
+  - /assets/img/portfolio/7fyn3t4cme.webp
+  - /assets/img/portfolio/mh55j7ud1r.webp
+  - /assets/img/portfolio/z1wp2n17jm.webp
+  - /assets/img/portfolio/gjup4a6srv.webp
+  - /assets/img/portfolio/qa6avqt1tt.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T15:16:09+09:00'
 ---
 
 역삼 멀티캠퍼스에서 열린 **삼성 청년 SW 아카데미(SSAFY) 6기 수료식** 무대에 솔미디어랩이 대형 **LED 전광판을 렌탈**로 구성했습니다. 무대 정면을 채우는 화면에 온라인으로 참여한 수료생들의 모습과 행사 영상을 담았습니다.
