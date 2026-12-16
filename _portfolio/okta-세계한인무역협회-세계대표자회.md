@@ -1,4 +1,5 @@
 ---
+slug: okta세계한인무역협회세계대표자회
 title: OKTA 세계한인무역협회 세계대표자회
 post_date: 2026-12-16T18:08:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/02_임원워크숍무대.webp
-  - /assets/img/portfolio/08_공연배경화면.webp
-  - /assets/img/portfolio/07_공연화상화면.webp
-  - /assets/img/portfolio/06_영상메시지.webp
-  - /assets/img/portfolio/04_발표자료화면.webp
-  - /assets/img/portfolio/05_콘솔석전경.webp
-  - /assets/img/portfolio/03_측면화면중계.webp
-  - /assets/img/portfolio/01_리허설전경.webp
+  - /assets/img/portfolio/k9jdx09y9b.webp
+  - /assets/img/portfolio/xpdahvef6w.webp
+  - /assets/img/portfolio/jiv5ginka0.webp
+  - /assets/img/portfolio/jrn5bgm1bg.webp
+  - /assets/img/portfolio/8m6lqxmfob.webp
+  - /assets/img/portfolio/1tzsqkeluo.webp
+  - /assets/img/portfolio/clciw8uz85.webp
+  - /assets/img/portfolio/75yeebcf54.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T18:09:48+09:00'
 ---
 
 ## 현장 개요
