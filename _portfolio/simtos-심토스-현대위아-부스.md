@@ -1,4 +1,5 @@
 ---
+slug: simtos심토스현대위아부스
 title: SIMTOS(심토스) 현대위아 부스
 post_date: 2026-12-16T16:44:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: Flexible 곡면형 커브드 LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_LED링스크린_메인로고.webp
-  - /assets/img/portfolio/07_다크배경_로고.webp
-  - /assets/img/portfolio/03_파티클콘텐츠_송출.webp
-  - /assets/img/portfolio/04_전시장전경.webp
-  - /assets/img/portfolio/05_로고화면_근접.webp
-  - /assets/img/portfolio/06_송출화면_점검.webp
-  - /assets/img/portfolio/02_보케콘텐츠_송출.webp
+  - /assets/img/portfolio/7757rnznqr.webp
+  - /assets/img/portfolio/t31807pg1b.webp
+  - /assets/img/portfolio/bm82rep1tf.webp
+  - /assets/img/portfolio/e2iupfi7z9.webp
+  - /assets/img/portfolio/ylluy0vr9e.webp
+  - /assets/img/portfolio/9wqm5l0h4e.webp
+  - /assets/img/portfolio/eu1860a3xb.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T16:45:20+09:00'
 ---
 
 일산 킨텍스에서 열린 **SIMTOS(심토스)** 전시회 현대위아 부스에 **LED 전광판 렌탈**을 진행했습니다. 부스 상부를 따라 화면이 이어지는 **링 형태의 LED 스크린**으로, 전시장 통로에서 고개를 들면 브랜드 로고와 영상이 바로 눈에 들어오도록 구성한 현장입니다.
