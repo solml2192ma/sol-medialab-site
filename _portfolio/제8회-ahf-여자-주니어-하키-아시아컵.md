@@ -1,8 +1,5 @@
 ---
 title: 제8회 AHF 여자 주니어 하키 아시아컵
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-03T14:18:43+09:00
 slug: 제8회ahf여자주니어하키아시아컵
 post_date: 2026-12-03T14:15:00+09:00
 overview_category:
@@ -23,6 +20,9 @@ gallery:
   - /assets/img/portfolio/ba9b3q6f9b.webp
   - /assets/img/portfolio/aj4g9oj394.webp
   - /assets/img/portfolio/xlamisqxco.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T18:01:34+09:00'
 ---
 
 일본 나고야 기후현 가카미가하라시 가와사키 중공업 하키 스타디움에서 열린 제8회 AHF 여자 주니어 하키 아시아컵에 **옥외용 LED 전광판**을 렌탈 운영한 사례입니다. 하키 경기장 한쪽에 대형 화면을 두고 대회 안내와 후원사 영상, 경기 분위기를 담은 콘텐츠를 송출했습니다.
