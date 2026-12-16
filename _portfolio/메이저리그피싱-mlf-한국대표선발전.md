@@ -1,8 +1,5 @@
 ---
 title: 메이저리그피싱(MLF) 한국대표선발전
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-16T17:10:02+09:00
 slug: 메이저리그피싱mlf한국대표선발전
 post_date: 2026-12-16T17:08:00+09:00
 overview_category:
@@ -23,6 +20,9 @@ gallery:
   - /assets/img/portfolio/6og69q6qir.webp
   - /assets/img/portfolio/f6cpy601dy.webp
   - /assets/img/portfolio/jaotwiuz0c.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T18:00:22+09:00'
 ---
 
 ## 현장 소개

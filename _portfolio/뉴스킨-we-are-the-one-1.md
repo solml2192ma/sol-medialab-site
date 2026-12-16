@@ -1,8 +1,5 @@
 ---
 title: 뉴스킨 WE ARE THE ONE 1
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-07T15:35:51+09:00
 slug: 뉴스킨wearetheone1
 post_date: 2026-12-07T15:34:00+09:00
 overview_category:
@@ -23,6 +20,9 @@ gallery:
   - /assets/img/portfolio/mbkt557404.webp
   - /assets/img/portfolio/bg8bjiatst.webp
   - /assets/img/portfolio/fpmhcu8bof.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T18:00:47+09:00'
 ---
 
 세종대학교 광개토관 그랜드볼룸에서 열린 **뉴스킨 'WE ARE THE ONE 1'** 제품 소개 행사에서 솔미디어랩이 **LED 전광판 운영**을 담당했습니다. 오프닝, 내빈 소개, 발표, 공연이 이어지는 동안 무대 화면을 순서에 맞춰 송출했습니다.
