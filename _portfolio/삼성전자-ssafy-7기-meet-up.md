@@ -1,4 +1,5 @@
 ---
+slug: 삼성전자ssafy7기meetup
 title: 삼성전자 SSAFY 7기 Meet Up
 post_date: 2026-12-16T17:34:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_메인타이틀화면.webp
-  - /assets/img/portfolio/05_화상참여화면.webp
-  - /assets/img/portfolio/08_공연영상.webp
-  - /assets/img/portfolio/06_토크세션.webp
-  - /assets/img/portfolio/07_축하공연.webp
-  - /assets/img/portfolio/02_강당전경.webp
-  - /assets/img/portfolio/03_강연.webp
-  - /assets/img/portfolio/04_발표와채팅창.webp
+  - /assets/img/portfolio/jvd0o155te.webp
+  - /assets/img/portfolio/2s17gm989m.webp
+  - /assets/img/portfolio/t0rgpovrrm.webp
+  - /assets/img/portfolio/ggqkx4hcle.webp
+  - /assets/img/portfolio/u5zbsbg7xn.webp
+  - /assets/img/portfolio/tg4eh3m1ms.webp
+  - /assets/img/portfolio/yt5ydf2dhc.webp
+  - /assets/img/portfolio/chpjawulx5.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T17:35:41+09:00'
 ---
 
 ## 현장 개요
