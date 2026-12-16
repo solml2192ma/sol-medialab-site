@@ -1,4 +1,5 @@
 ---
+slug: bbs불교방송인천연등축제
 title: BBS불교방송 인천연등축제
 post_date: 2026-12-16T17:48:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P4mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_객석과중계카메라.webp
-  - /assets/img/portfolio/07_본행사중계화면.webp
-  - /assets/img/portfolio/08_공연배경영상.webp
-  - /assets/img/portfolio/03_리허설영상송출.webp
-  - /assets/img/portfolio/04_측면무대화면.webp
-  - /assets/img/portfolio/05_BBS불교방송화면.webp
-  - /assets/img/portfolio/01_개막전타이틀화면.webp
-  - /assets/img/portfolio/02_리허설무대전경.webp
+  - /assets/img/portfolio/cuonk82qkh.webp
+  - /assets/img/portfolio/03ff4du3ce.webp
+  - /assets/img/portfolio/kywdeg5wtj.webp
+  - /assets/img/portfolio/u7ul8mmb1c.webp
+  - /assets/img/portfolio/q84qecu30f.webp
+  - /assets/img/portfolio/7zj3u8qres.webp
+  - /assets/img/portfolio/pi78qgubb7.webp
+  - /assets/img/portfolio/zunndbpy6s.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T17:49:11+09:00'
 ---
 
 인천 송도컨벤시아에서 열린 **인천연등축제** 현장에 무대용 **LED 전광판 렌탈**을 진행했습니다. 사단법인 인천불교총연합회가 주최하고 BBS불교방송이 주관방송사로 함께한 실내 봉축 행사로, 무대 중앙의 대형 불화를 사이에 두고 좌우에 LED 화면을 세팅했습니다.
