@@ -1,9 +1,12 @@
 ---
-slug: 삼성전자ssafy8기입학식
 title: 삼성전자 SSAFY 8기 입학식
+post_author: hongbj123-create
+last_human_editor: hongbj123-create
+last_human_edit: 2026-12-16T14:01:26+09:00
+slug: 삼성전자ssafy8기입학식
 post_date: 2026-12-16T14:00:00+09:00
 overview_category:
-  - 공연·행사
+  - 컨퍼런스·세미나
 location: 역삼 멀티캠퍼스
 installation_region_selected: 서울특별시 강남구
 installation_year: 2022년
@@ -20,9 +23,6 @@ gallery:
   - /assets/img/portfolio/rngo37r3y7.webp
   - /assets/img/portfolio/gp956kzf1g.webp
   - /assets/img/portfolio/hnxtz441sw.webp
-post_author: 'hongbj123-create'
-last_human_editor: 'hongbj123-create'
-last_human_edit: '2026-12-16T14:01:26+09:00'
 ---
 
 역삼 멀티캠퍼스에서 열린 **삼성 청년 SW 아카데미 8기 입학식**에 솔미디어랩이 **LED 전광판 렌탈**을 지원했습니다. 강당 무대 전면을 채우는 대형 LED 화면으로 입학생의 얼굴, 교육 소개 자료, 기념 이미지를 이어서 보여주었습니다.
