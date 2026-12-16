@@ -1,8 +1,5 @@
 ---
 title: 방송통신위원회 IBCC 방송공동제작 국제콘퍼런스
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-07T15:00:54+09:00
 slug: 방송통신위원회ibcc방송공동제작국제콘퍼런스
 post_date: 2026-12-07T14:59:00+09:00
 overview_category:
@@ -15,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_무대화면전경.webp
-  - /assets/img/portfolio/02_콘퍼런스홀전경.webp
-  - /assets/img/portfolio/03_기조연설분할화면.webp
-  - /assets/img/portfolio/04_세션패널진행.webp
-  - /assets/img/portfolio/05_해외발표자료화면.webp
-  - /assets/img/portfolio/06_발표화면과객석.webp
-  - /assets/img/portfolio/07_후방에서본중계장면.webp
-  - /assets/img/portfolio/08_무대앞모니터.webp
+  - /assets/img/portfolio/781q98fyvl.webp
+  - /assets/img/portfolio/5vrqjxkfx3.webp
+  - /assets/img/portfolio/e1gwltcuol.webp
+  - /assets/img/portfolio/cja4fdok6l.webp
+  - /assets/img/portfolio/7zar0122xd.webp
+  - /assets/img/portfolio/otmqvtv4r9.webp
+  - /assets/img/portfolio/wj2mvmysis.webp
+  - /assets/img/portfolio/3mfhl6rjks.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T17:06:48+09:00'
 ---
 
 노보텔앰배서더 강남에서 열린 **IBCC 2022 방송공동제작 국제콘퍼런스**(방송통신위원회, 정보통신정책연구원 KISDI)에 솔미디어랩이 **LED 전광판 렌탈**로 함께했습니다. 무대 배경 전체를 가로로 긴 LED 화면으로 구성했습니다.
