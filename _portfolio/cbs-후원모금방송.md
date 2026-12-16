@@ -1,4 +1,5 @@
 ---
+slug: cbs후원모금방송
 title: CBS 후원모금방송
 post_date: 2026-12-16T15:20:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_화면세팅점검.webp
-  - /assets/img/portfolio/07_최종점검.webp
-  - /assets/img/portfolio/03_방송세트.webp
-  - /assets/img/portfolio/04_배경그래픽화면.webp
-  - /assets/img/portfolio/05_타이틀영상송출.webp
-  - /assets/img/portfolio/01_스튜디오전체.webp
-  - /assets/img/portfolio/02_메인화면타이틀.webp
+  - /assets/img/portfolio/efen37tykc.webp
+  - /assets/img/portfolio/0f7tzksowv.webp
+  - /assets/img/portfolio/0otw17yjej.webp
+  - /assets/img/portfolio/febr6e5nsp.webp
+  - /assets/img/portfolio/lsis8w1wr6.webp
+  - /assets/img/portfolio/af165cflhh.webp
+  - /assets/img/portfolio/gc3brk4cff.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-16T15:20:25+09:00'
 ---
 
 목동 CBS 스튜디오에서 진행된 CBS TV 개국 20주년 특별후원방송 '주여 나를 보내소서' 무대에 솔미디어랩이 **p2 LED 전광판을 렌탈**로 구성했습니다. 중앙의 와이드 화면과 높이를 달리한 세로형 LED를 함께 배치해 방송 세트의 배경을 만들었습니다.
