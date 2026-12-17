@@ -1,4 +1,5 @@
 ---
+slug: cbs스튜디오하나님을기쁘시게1
 title: CBS 스튜디오 "하나님을 기쁘시게"
 post_date: 2026-12-17T13:08:00+09:00
 overview_category:
@@ -11,11 +12,14 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/01_방송세트.webp
-  - /assets/img/portfolio/03_화면송출.webp
-  - /assets/img/portfolio/04_스튜디오전경.webp
-  - /assets/img/portfolio/05_측면전경.webp
-  - /assets/img/portfolio/02_녹화현장.webp
+  - /assets/img/portfolio/0nmwslfzqn.webp
+  - /assets/img/portfolio/y714lo6s2t.webp
+  - /assets/img/portfolio/btnj8xgie2.webp
+  - /assets/img/portfolio/s5oeifed9v.webp
+  - /assets/img/portfolio/t6l7kv46h9.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T13:09:22+09:00'
 ---
 
 **카메라가 계속 비추는 배경 화면, 무엇부터 확인해야 할까요?**
