@@ -1,4 +1,5 @@
 ---
+slug: semiconkoreatel부스
 title: Semicon Korea TEL부스
 post_date: 2026-12-17T14:32:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/04_벽면LED_영상3.webp
-  - /assets/img/portfolio/05_벽면LED_영상4.webp
-  - /assets/img/portfolio/06_벽면LED_TEL화면.webp
-  - /assets/img/portfolio/07_벽면LED_측면.webp
-  - /assets/img/portfolio/01_부스전경.webp
-  - /assets/img/portfolio/02_벽면LED_영상1.webp
-  - /assets/img/portfolio/03_벽면LED_영상2.webp
+  - /assets/img/portfolio/zr5yoemhkk.webp
+  - /assets/img/portfolio/38lb2k58o0.webp
+  - /assets/img/portfolio/s7dv5tnuuq.webp
+  - /assets/img/portfolio/pybz61vx5q.webp
+  - /assets/img/portfolio/h8ifc82pzg.webp
+  - /assets/img/portfolio/ncbcfgh3me.webp
+  - /assets/img/portfolio/ktk2toa1ek.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T14:32:46+09:00'
 ---
 
 ## 장비를 가져올 수 없는 전시회, 화면이 설명합니다
