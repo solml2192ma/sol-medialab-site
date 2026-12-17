@@ -1,4 +1,5 @@
 ---
+slug: 삼성전자ssafy7기입학식
 title: 삼성전자 SSAFY 7기 입학식
 post_date: 2026-12-17T13:59:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/02_행사장전경.webp
-  - /assets/img/portfolio/08_단체사진.webp
-  - /assets/img/portfolio/05_교육생연결화면.webp
-  - /assets/img/portfolio/06_토크세션.webp
-  - /assets/img/portfolio/07_영상송출.webp
-  - /assets/img/portfolio/03_방송카메라.webp
-  - /assets/img/portfolio/01_입학식화면.webp
+  - /assets/img/portfolio/z92dcv19di.webp
+  - /assets/img/portfolio/29qmmqz75s.webp
+  - /assets/img/portfolio/fwf2ylz0l4.webp
+  - /assets/img/portfolio/ct9pygk7b1.webp
+  - /assets/img/portfolio/5iekuhj54z.webp
+  - /assets/img/portfolio/271vvvq2ek.webp
+  - /assets/img/portfolio/ks4fe2uaso.webp
   - blob:https://solmelab.com/7d42336b-cab8-47cf-92f9-35bc5ea93ad6
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T14:00:28+09:00'
 ---
 
 ## 현장 개요
