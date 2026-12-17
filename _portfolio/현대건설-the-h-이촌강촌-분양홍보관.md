@@ -1,4 +1,5 @@
 ---
+slug: 현대건설theh이촌강촌분양홍보관
 title: 현대건설 THE H 이촌강촌 분양홍보관
 post_date: 2026-12-17T15:31:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/03_로고화면.webp
-  - /assets/img/portfolio/02_로고점등.webp
-  - /assets/img/portfolio/08_로고점등측면.webp
-  - /assets/img/portfolio/06_홍보관벽면측면.webp
-  - /assets/img/portfolio/07_로고측면.webp
-  - /assets/img/portfolio/04_영상콘텐츠.webp
-  - /assets/img/portfolio/01_입구전면.webp
+  - /assets/img/portfolio/wgdk5ml56u.webp
+  - /assets/img/portfolio/zm092mmbpi.webp
+  - /assets/img/portfolio/wqy6rt7fsp.webp
+  - /assets/img/portfolio/6az9g6ysok.webp
+  - /assets/img/portfolio/9e6e6mhf8b.webp
+  - /assets/img/portfolio/e01er8mdqu.webp
+  - /assets/img/portfolio/dd521nx5rj.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T15:32:18+09:00'
 ---
 
 ## 현장 소개
