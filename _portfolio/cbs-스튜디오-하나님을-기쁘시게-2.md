@@ -1,4 +1,5 @@
 ---
+slug: cbs스튜디오하나님을기쁘시게2
 title: CBS 스튜디오 "하나님을 기쁘시게"
 post_date: 2026-12-17T13:54:00+09:00
 overview_category:
@@ -11,8 +12,11 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/02_메인화면과날개화면.webp
-  - /assets/img/portfolio/01_스튜디오전경.webp
+  - /assets/img/portfolio/b0dk13xga6.webp
+  - /assets/img/portfolio/urjlnxjytv.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T13:55:10+09:00'
 ---
 
 **토크 세트의 배경, 카메라 앞에서도 흐트러지지 않아야 했습니다**
