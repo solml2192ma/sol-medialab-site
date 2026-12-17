@@ -1,4 +1,5 @@
 ---
+slug: cbs클래식콘서트
 title: CBS 클래식콘서트
 post_date: 2026-12-17T12:55:00+09:00
 overview_category:
@@ -11,14 +12,17 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/05_화면근접.webp
-  - /assets/img/portfolio/06_오케스트라화면정면.webp
-  - /assets/img/portfolio/08_관람객촬영.webp
-  - /assets/img/portfolio/07_관람객이동중.webp
-  - /assets/img/portfolio/02_로비전경.webp
-  - /assets/img/portfolio/03_로비_화면구성.webp
-  - /assets/img/portfolio/04_오케스트라소개화면.webp
-  - /assets/img/portfolio/01_대표_출연자소개화면.webp
+  - /assets/img/portfolio/hcyhffxxz6.webp
+  - /assets/img/portfolio/lule7y5xbo.webp
+  - /assets/img/portfolio/b9m9v0hfby.webp
+  - /assets/img/portfolio/d4c866gosd.webp
+  - /assets/img/portfolio/hyccijnwfb.webp
+  - /assets/img/portfolio/x1k561mrod.webp
+  - /assets/img/portfolio/mqwtpx35a9.webp
+  - /assets/img/portfolio/580s9tc75c.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T13:00:25+09:00'
 ---
 
 ## 현장 개요
