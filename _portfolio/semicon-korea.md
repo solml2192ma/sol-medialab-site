@@ -1,8 +1,5 @@
 ---
 title: Semicon Korea TEL부스
-post_author: hongbj123-create
-last_human_editor: solml2192ma
-last_human_edit: 2026-09-28T16:04:26+09:00
 slug: semiconkorea
 post_date: 2026-08-20T13:04:19+09:00
 overview_category:
@@ -18,9 +15,12 @@ installation_project: ''
 gallery:
   - /assets/img/portfolio/ovwcngrv1j.webp
   - /assets/img/portfolio/3ie8ahurlz.webp
-  - /assets/img/portfolio/03_큐브콘텐츠.webp
-  - /assets/img/portfolio/04_큐브와벽면LED.webp
-  - /assets/img/portfolio/01_부스전경.webp
+  - /assets/img/portfolio/ywx04p8sz2.webp
+  - /assets/img/portfolio/o3jeat82r3.webp
+  - /assets/img/portfolio/f5jglx58zl.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T14:31:09+09:00'
 ---
 
 ## 현장 소개
