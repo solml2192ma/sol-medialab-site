@@ -1,4 +1,5 @@
 ---
+slug: 비오템biotherm2
 title: 비오템 (Biotherm)
 post_date: 2026-12-17T15:01:00+09:00
 overview_category:
@@ -11,12 +12,15 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_내부전경.webp
-  - /assets/img/portfolio/07_LED화면벽.webp
-  - /assets/img/portfolio/08_LED화면내부.webp
-  - /assets/img/portfolio/02_부스측면.webp
-  - /assets/img/portfolio/03_입구전경.webp
-  - /assets/img/portfolio/01_부스전경.webp
+  - /assets/img/portfolio/8ztqkeqpj4.webp
+  - /assets/img/portfolio/tkdfd3dmk9.webp
+  - /assets/img/portfolio/xu7wxg0gdx.webp
+  - /assets/img/portfolio/w95opagmh6.webp
+  - /assets/img/portfolio/4hkk4rrxbr.webp
+  - /assets/img/portfolio/462i17hxrc.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T15:01:47+09:00'
 ---
 
 ## 현장 개요
