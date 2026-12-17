@@ -1,4 +1,5 @@
 ---
+slug: 발렌티노valentino
 title: 발렌티노 (Valentino)
 post_date: 2026-12-17T15:20:00+09:00
 overview_category:
@@ -11,11 +12,14 @@ installation_solution: P1mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/06_영상송출1.webp
-  - /assets/img/portfolio/07_영상송출2.webp
-  - /assets/img/portfolio/02_설치완료정면.webp
-  - /assets/img/portfolio/03_좌측각도.webp
-  - /assets/img/portfolio/04_우측각도.webp
+  - /assets/img/portfolio/o3ofm6kt6l.webp
+  - /assets/img/portfolio/27ta97ghya.webp
+  - /assets/img/portfolio/3lnd8ikhnn.webp
+  - /assets/img/portfolio/2quq4z1gqy.webp
+  - /assets/img/portfolio/h4jex1yrt9.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T15:21:34+09:00'
 ---
 
 ## 프로젝트 개요
