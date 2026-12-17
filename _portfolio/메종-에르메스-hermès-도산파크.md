@@ -1,8 +1,5 @@
 ---
 title: 메종 에르메스(HERMÈS) 도산파크
-post_author: hongbj123-create
-last_human_editor: hongbj123-create
-last_human_edit: 2026-12-17T15:37:12+09:00
 slug: 메종에르메스hermès도산파크
 post_date: 2026-12-17T15:35:00+09:00
 overview_category:
@@ -19,6 +16,9 @@ gallery:
   - /assets/img/portfolio/5bhetrdxm3.webp
   - /assets/img/portfolio/jibbdaewz3.webp
   - /assets/img/portfolio/5cllu9d5n1.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T15:38:54+09:00'
 ---
 
 에르메스 팝업스토어 공간에 75인치 TV 사이니지를 렌탈로 세팅한 사례입니다. 브랜드의 분위기를 전달하는 팝업 공간에서는 화면 하나가 공간 전체의 인상을 좌우하기 때문에, 디스플레이가 벽면과 어떻게 어우러지는지가 가장 중요한 요소였습니다.
