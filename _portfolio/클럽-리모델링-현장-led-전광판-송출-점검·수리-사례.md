@@ -1,4 +1,5 @@
 ---
+slug: 클럽리모델링현장led전광판송출점검수리사례
 title: 클럽 리모델링 현장 LED 전광판 송출 점검·수리 사례
 post_date: 2026-12-17T15:13:00+09:00
 overview_category:
@@ -11,10 +12,13 @@ installation_solution: 유지 보수
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/04_프리뷰이상2.webp
-  - /assets/img/portfolio/01_송출화면.webp
-  - /assets/img/portfolio/02_바탕화면.webp
-  - /assets/img/portfolio/03_프리뷰이상1.webp
+  - /assets/img/portfolio/44w3idtv9i.webp
+  - /assets/img/portfolio/0k617zo3en.webp
+  - /assets/img/portfolio/wdqop590o7.webp
+  - /assets/img/portfolio/ij0t66rxb4.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-17T15:13:30+09:00'
 ---
 
 ## 현장 개요
