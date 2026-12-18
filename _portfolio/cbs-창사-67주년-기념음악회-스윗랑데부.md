@@ -1,4 +1,5 @@
 ---
+slug: cbs창사67주년기념음악회스윗랑데부
 title: CBS 창사 67주년 기념음악회 스윗랑데부
 post_date: 2026-12-18T16:26:00+09:00
 overview_category:
@@ -11,11 +12,14 @@ installation_solution: P3mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/04_콘텐츠송출화면.webp
-  - /assets/img/portfolio/05_핑크톤화면.webp
-  - /assets/img/portfolio/02_로비LED화면.webp
-  - /assets/img/portfolio/03_크리스마스트리화면.webp
-  - /assets/img/portfolio/01_콘서트홀로비전경.webp
+  - /assets/img/portfolio/z2smi76xns.webp
+  - /assets/img/portfolio/5t419qvy1j.webp
+  - /assets/img/portfolio/6fov6c4kvy.webp
+  - /assets/img/portfolio/c9jej7s4my.webp
+  - /assets/img/portfolio/d9hrjszwyq.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-18T16:27:19+09:00'
 ---
 
 **잠실 롯데콘서트홀**에서 열린 **CBS 창사 67주년 기념음악회 '스윗랑데부'**에 **200인치급 실내 LED 전광판을 렌탈**했습니다. 공연장 안이 아니라 관객이 입장하기 전 머무는 로비에 세운 화면이라, 음악회의 분위기를 처음 전하는 포토존이자 안내 화면 역할을 했습니다.
