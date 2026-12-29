@@ -1,4 +1,5 @@
 ---
+slug: k박람회중소벤처기업부브랜드k홍보부스
 title: K박람회 중소벤처기업부 브랜드K 홍보부스
 post_date: 2026-12-29T15:49:00+09:00
 overview_category:
@@ -11,13 +12,16 @@ installation_solution: Flexible 곡면형 커브드 LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/07_음식영상화면.webp
-  - /assets/img/portfolio/05_글로벌피칭송출화면.webp
-  - /assets/img/portfolio/06_부스화면연출.webp
-  - /assets/img/portfolio/03_홍보영상송출화면.webp
-  - /assets/img/portfolio/04_곡면화면측면.webp
-  - /assets/img/portfolio/01_부스외관전경.webp
-  - /assets/img/portfolio/02_부스안화면.webp
+  - /assets/img/portfolio/5afzl7xbdj.webp
+  - /assets/img/portfolio/xt1d99x2zs.webp
+  - /assets/img/portfolio/w3fykuk2bl.webp
+  - /assets/img/portfolio/3m099nweyj.webp
+  - /assets/img/portfolio/02yftxbaok.webp
+  - /assets/img/portfolio/ak49gf8e9k.webp
+  - /assets/img/portfolio/1sd298proo.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-29T15:49:26+09:00'
 ---
 
 **서울 강남구 코엑스**에서 열린 **K박람회 중소벤처기업부 브랜드K 홍보부스**에 **LED 전광판을 렌탈**해 부스 중앙의 메인 화면으로 운영했습니다. 부스 안쪽 벽면을 따라 휘어지는 곡면 구성으로 브랜드K 홍보 영상과 온라인 글로벌 진출 피칭 화면을 송출했고, 전시 기간 내내 방송 촬영과 관람이 함께 이어졌습니다.
