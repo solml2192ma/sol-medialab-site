@@ -1,4 +1,5 @@
 ---
+slug: cbs공개스튜디오하나님을기쁘시게1
 title: CBS 공개스튜디오 "하나님을 기쁘시게"
 post_date: 2026-12-29T14:42:00+09:00
 overview_category:
@@ -11,11 +12,14 @@ installation_solution: P2mm LED전광판
 installation_solution_custom: ''
 installation_project: ''
 gallery:
-  - /assets/img/portfolio/04_화면정면.webp
-  - /assets/img/portfolio/05_날개화면과정면.webp
-  - /assets/img/portfolio/02_와이드화면전경.webp
-  - /assets/img/portfolio/03_측면에서본LED.webp
-  - /assets/img/portfolio/01_스튜디오LED전경.webp
+  - /assets/img/portfolio/gw3b9mlciu.webp
+  - /assets/img/portfolio/s7bdr89rmv.webp
+  - /assets/img/portfolio/r3w7m94y8w.webp
+  - /assets/img/portfolio/4jijhooxo0.webp
+  - /assets/img/portfolio/smwov8u3ej.webp
+post_author: 'hongbj123-create'
+last_human_editor: 'hongbj123-create'
+last_human_edit: '2026-12-29T14:43:23+09:00'
 ---
 
 **서울 양천구 목동 CBS 공개스튜디오**에서 진행된 **CBS 「하나님을 기쁘시게」 방송 촬영**에 **LED 전광판을 렌탈**했습니다. 밴드 세트가 놓인 스튜디오 한가운데에 대형 메인 화면과 양옆의 세로형 날개 화면을 함께 배치해, 카메라에 담기는 무대 배경 전체를 LED로 구성한 현장입니다.
